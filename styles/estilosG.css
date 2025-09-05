@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'open sans', 'helvetica neue', helvetica, arial, sans-serif;
+}
+
+.nav {
+    display: flex;
+    background-color: rgb(34, 34, 34);
+    width: 100vw;
+    justify-content: space-around;
+    height: 100px;
+    align-items: center;
+}
+
+.nav2 {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.dos {
+    display: flex;
+    gap: 5;
+}
+
+.multimedia {
+    color: rgb(72, 149, 249);
+}
+
+.diseño {
+    color: rgb(255, 255, 255);
+}
+
+hr {
+    display: flex;
+    border: none;
+    height: 5px;
+    background-color: rgb(0, 132, 255);
+    width: 100vw;
+    margin: 0px 0;
+}
+
+.nav2 h3 a {
+    display: flex;
+    text-decoration: none;
+    color: white;
+}
+
+.nav2 h3 a.azul {
+    color: rgb(72, 149, 249);
+    font-weight: bold;
+}
+
+
+.inicio a {
+    color: rgb(72, 149, 249);
+    text-decoration: none;
+}
+
+.nosotros a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.servicios a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.contacto a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+.img1 {
+    background-image: url('../assets/fotos/images/cabecera.jpg');
+    background-position: center;
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+}
+
+.img1 h3 {
+    color: white;
+    font-size: 18px;
+    width: 1000px;
+}
+
+.img1 h1 {
+    font-size: 50px;
+    align-items: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.sobre {
+    color: white;
+    font-size: 18px;
+    width: 1000px;
+    gap: 2px;
+}
+
+.boletin {
+    background-color: rgb(34, 34, 34);
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100vw;
+}
+
+.bole2 {
+    display: flex;
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.boletin h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.ingrese {
+    display: flex;
+    gap: 10px;
+}
+
+.ingrese input {
+    display: flex;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    min-width: 250px;
+}
+
+.suscribete {
+    display: flex;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.suscribete:hover {
+    background-color: #c0392b;
+}
+
+.images3 {
+    display: flex;
+    padding: 5px;
+    padding-left: 100px;
+    padding-right: 100px;
+    gap: 20px;
+    text-align: center;
+}
+
+.html5 p {
+    margin: 20px;
+    padding: 15px;
+}
+
+.css3 p {
+    margin: 20px;
+    padding: 15px;
+}
+
+.diseño2 p {
+    margin: 20px;
+    padding: 15px;
+}
+
+.footer {
+    background-color: rgb(0, 132, 255);
+    height: 100px;
+    width: 100vw;
+}
+
+.footer p {
+    color: white;
+    text-align: center;
+    padding-top: 45px;
+}
+
+/* PAGINA 2 */
+
+.otros {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    margin-left: 150px;
+    gap: 10px;
+}
+
+.nosotross {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+
+.abajo {
+    background-color: rgb(41, 52, 57);
+    padding: 20px;
+}
+
+.abajo p {
+    color: white;
+}
+
+.hacemos {
+    background-color: rgb(41, 52, 57);
+    padding-left: 20px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    padding-right: 25px;
+    width: 350px;
+    height: 280px;
+    margin-left: 1000px;
+    margin-top: -480px;
+    margin-bottom: 230px;
+}
+
+.hacemos p {
+    color: white;
+}
+
+.hacemos h2 {
+    color: white;
+}
+
+.imgM {
+    width: 800px;
+    height: 200px;
+    overflow: hidden;
+}
+
+/* PAGINA 3 */
+
+.web {
+    background-color: rgb(222, 222, 222);
+    height: 200px;
+    padding-left: 25px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border: 2px solid rgb(160, 158, 158);
+}
+
+.desarrollow {
+    background-color: rgb(222, 222, 222);
+    height: 200px;
+    padding-left: 25px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border: 2px solid rgb(160, 158, 158);
+}
+
+.host {
+    background-color: rgb(222, 222, 222);
+    height: 200px;
+    padding-left: 25px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border: 2px solid rgb(160, 158, 158);
+}
+
+.servi {
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    margin-left: 100px;
+    width: 800px;
+    padding-left: 25px;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 30px;
+}
+
+.hacemos2 {
+    background-color: rgb(41, 52, 57);
+    padding-left: 20px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    padding-right: 25px;
+    width: 350px;
+    height: 280px;
+    margin-left: 1000px;
+    margin-top: -700px;
+    margin-bottom: 430px;
+}
+
+.hacemos2 p {
+    color: white;
+}
+
+.hacemos2 h2 {
+    color: white;
+}
+
+/* PAGINA 4 */
+
+.con {
+    margin-left: 150px;
+    margin-bottom: 400px;
+    margin-right: 600px;
+}
+
+.con input {
+    width: 100%;
+    max-width: 90%;
+    height: 45px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #6f6e6e;
+    border-radius: 2px;
+    box-sizing: border-box;
+}
+
+.con .ing2 input {
+    width: 100%;
+    max-width: 90%;
+    padding: 70px;
+    font-size: 16px;
+    border: 1px solid #6f6e6e;
+    border-radius: 2px;
+}
+
+.con .Enviar {
+    width: 100%;
+    max-width: 90%;
+    height: 45px;
+    background-color: rgb(255, 71, 4);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    border: 1px solid #6f6e6e;
+    border-radius: 2px;
+
+
+}
+
+.con .Enviar:hover {
+    background-color: rgb(255, 55, 0);
+    /* efecto al pasar el mouse */
+}
+
+.hacemos3 {
+    background-color: rgb(41, 52, 57);
+    padding-left: 20px;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    padding-right: 25px;
+    width: 350px;
+    height: 280px;
+    margin-left: 1000px;
+    margin-top: -920px;
+    margin-bottom: 280px;
+}
+
+.hacemos3 p {
+    color: white;
+}
+
+.hacemos3 h2 {
+    color: white;
+}
+
+.mapa img{
+    margin: 997px;
+    margin-top: -290px;
+    margin-bottom: 50px;
+    width: 350px;
+    height: 230px;
+}
